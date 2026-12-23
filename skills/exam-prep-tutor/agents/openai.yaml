@@ -1,0 +1,4 @@
+interface:
+  display_name: "三步期末复习"
+  short_description: "按老师课件顺序串讲相邻章节，分清习题和真题，针对错题整理笔记"
+  default_prompt: "用 $exam-prep-tutor 按我的课件顺序继续复习，简单的快讲，难点讲透。"
